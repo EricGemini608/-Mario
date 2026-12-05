@@ -1,0 +1,14 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open 超級問答冒險_角色更換無旗子版.html",
+            "file": "c:\\Users\\user\\Desktop\\藥理遊戲\\超級問答冒險_角色更換無旗子版.html"
+        }
+    ]
+}
